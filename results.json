@@ -1,0 +1,1 @@
+[{"Algorithm": "Logistic Regression", "Accuracy": "84.44%", "F1 Score": "0.84"}, {"Algorithm": "KNN", "Accuracy": "75.56%", "F1 Score": "0.75"}, {"Algorithm": "Decision Tree", "Accuracy": "77.78%", "F1 Score": "0.78"}]

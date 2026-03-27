@@ -1,0 +1,19 @@
+/* Append to existing css explicitly, keeping old ones as well */
+@import url('style.css');
+
+.glass-select {
+    width: 100%;
+    padding: 0.75rem;
+    background: rgba(15, 23, 42, 0.6);
+    color: white;
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+}
+.glass-select option {
+    background: #0f172a;
+    color: white;
+}
